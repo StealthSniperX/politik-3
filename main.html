@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>E-Sport Präsentation</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background: #0f172a;
+        color: white;
+        overflow: hidden;
+    }
+
+    .container {
+        width: 100vw;
+        height: 100vh;
+        position: relative;
+    }
+
+    .slide {
+        width: 100%;
+        height: 100%;
+        padding: 80px;
+        position: absolute;
+        top: 0;
+        left: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        gap: 40px;
+        transition: transform 0.6s ease, opacity 0.6s ease;
+        opacity: 0;
+    }
+
+    .slide.active {
+        transform: translateX(-100%);
+        opacity: 1;
+    }
+
+    .slide.prev {
+        transform: translateX(-200%);
+        opacity: 0;
+    }
+
+    .frage {
+        font-size: 3.2em;
+        font-weight: bold;
+        border-bottom: 5px solid #38bdf8;
+        padding-bottom: 15px;
+    }
+
+    .bild img {
+        max-width: 65%;
+        max-height: 45vh;
+        border-radius: 20px;
+        box-shadow: 0 20px 50px rgba(0,0,0,0.7);
+    }
+
+    .text {
+        font-size: 1.6em;
+        max-width: 1000px;
+        line-height: 1.7;
+    }
+
+    .hinweis {
+        position: fixed;
+        bottom: 20px;
+        right: 25px;
+        font-size: 1em;
+        opacity: 0.6;
+    }
+
+    /* 📱 Handy-Version */
+    @media (max-width: 768px) {
+        .slide {
+            padding: 30px;
+            gap: 25px;
+        }
+
+        .frage {
+            font-size: 2em;
+        }
+
+        .text {
+            font-size: 1.1em;
+        }
+
+        .bild img {
+            max-width: 90%;
+            max-height: 35vh;
+        }
+
+        .hinweis {
+            font-size: 0.8em;
+        }
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- EINLEITUNG -->
+    <section class="slide active">
+        <div class="frage">Einleitung</div>
+        <div class="text">
+            In unserer Präsentation beschäftigen wir uns mit dem Thema
+            <strong>E-Sport</strong>. Dabei erklären wir, was E-Sport ist,
+            welche Gefahren und Chancen es gibt und ob man damit Geld
+            verdienen kann. Ziel ist es, einen Überblick über dieses
+            moderne und wachsende Thema zu geben.
+        </div>
+    </section>
+
+    <!-- SLIDE 1 -->
+    <section class="slide">
+        <div class="frage">Was ist E-Sport?</div>
+        <div class="bild">
+            <img src="https://www.psu.com/wp/wp-content/uploads/2023/09/esports1.jpg">
+        </div>
+        <div class="text">
+            E-Sport bezeichnet professionelles, wettbewerbsorientiertes
+            Videospielen. Spieler oder Teams treten bei organisierten
+            Turnieren gegeneinander an. Viele trainieren täglich mehrere
+            Stunden und entwickeln feste Spielstrategien.
+        </div>
+    </section>
+
+    <!-- SLIDE 2 -->
+    <section class="slide">
+        <div class="frage">Was sind Gefahren im E-Sport?</div>
+        <div class="bild">
+            <img src="https://hawk.live/storage/post-images/negative-impact-of-esports-on-players-mental-health-13268.jpg">
+        </div>
+        <div class="text">
+            Zu den Gefahren zählen Bewegungsmangel, lange Bildschirmzeiten,
+            Schlafprobleme und sozialer Rückzug. Besonders bei Jugendlichen
+            besteht die Gefahr, dass Schule oder Freizeitaktivitäten
+            vernachlässigt werden.
+        </div>
+    </section>
+
+    <!-- SLIDE 3 -->
+    <section class="slide">
+        <div class="frage">Kann E-Sport Körper und Geist schaden?</div>
+        <div class="bild">
+            <img src="https://cyberathletiks.com/wp-content/uploads/2021/01/negatives-of-gaming-and-esports.png">
+        </div>
+        <div class="text">
+            Ja, vor allem ohne Pausen. Häufige Folgen sind Rücken- und
+            Nackenschmerzen, Augenbelastung sowie psychischer Stress
+            durch Leistungsdruck oder Online-Mobbing.
+        </div>
+    </section>
+
+    <!-- SLIDE 4 -->
+    <section class="slide">
+        <div class="frage">Kann man mit E-Sport Geld verdienen?</div>
+        <div class="bild">
+            <img src="https://cdn.abcotvs.com/dip/images/4080624_082818-wls-video-games-vid.jpg">
+        </div>
+        <div class="text">
+            Ja, allerdings schaffen es nur wenige in den Profibereich.
+            Geld verdient man durch Turnierpreisgelder, Sponsoren,
+            Team-Gehälter oder Streaming. Für die meisten bleibt
+            E-Sport ein Hobby.
+        </div>
+    </section>
+
+    <!-- SLIDE 5 -->
+    <section class="slide">
+        <div class="frage">Welche Chancen bietet E-Sport?</div>
+        <div class="bild">
+            <img src="https://www.nutraceuticalsworld.com/wp-content/uploads/sites/12/2024/09/979_main-16.jpg">
+        </div>
+        <div class="text">
+            E-Sport fördert Teamarbeit, Reaktionsfähigkeit und strategisches
+            Denken. Zudem entstehen neue Berufe wie Coach, Analyst oder
+            Streamer. Für viele junge Menschen ist E-Sport auch ein
+            Einstieg in digitale Berufe.
+        </div>
+    </section>
+
+    <!-- SCHLUSS / EIGENE MEINUNG -->
+    <section class="slide">
+        <div class="frage">Eigene Meinung</div>
+        <div class="text">
+            Wir finden, dass E-Sport sowohl Chancen als auch Risiken hat.
+            Wichtig ist ein bewusster Umgang mit Gaming. Wenn man auf
+            Gesundheit, Pausen und Ausgleich achtet, kann E-Sport eine
+            sinnvolle Freizeitbeschäftigung und sogar eine berufliche
+            Möglichkeit sein.
+        </div>
+    </section>
+
+    <!-- ABSCHLUSS -->
+    <section class="slide">
+        <div class="frage">Fazit</div>
+        <div class="text">
+            Das war unsere Präsentation über E-Sport.  
+            Wir hoffen, wir konnten euch einen guten Überblick über
+            Gefahren, Chancen und Möglichkeiten im E-Sport geben.  
+            Vielen Dank fürs Zuhören!
+        </div>
+    </section>
+
+    <!-- QUELLEN -->
+    <section class="slide">
+        <div class="frage">Quellen</div>
+        <div class="text">
+            • Wikipedia<br><br>
+            • ChatGPT<br><br>
+            • Kicker
+        </div>
+    </section>
+
+</div>
+
+<div class="hinweis">⏭ Pfeiltasten benutzen</div>
+
+<script>
+    const slides = document.querySelectorAll(".slide");
+    let current = 0;
+
+    function updateSlides() {
+        slides.forEach((slide, index) => {
+            slide.classList.remove("active", "prev");
+            if (index === current) slide.classList.add("active");
+            if (index === current - 1) slide.classList.add("prev");
+        });
+    }
+
+    document.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowRight" || e.key === "ArrowDown") {
+            current = (current + 1) % slides.length;
+            updateSlides();
+        }
+        if (e.key === "ArrowLeft" || e.key === "ArrowUp") {
+            current = (current - 1 + slides.length) % slides.length;
+            updateSlides();
+        }
+    });
+</script>
+
+</body>
+</html>
